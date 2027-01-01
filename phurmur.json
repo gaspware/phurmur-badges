@@ -1,0 +1,12 @@
+{
+  "id": "badges",
+  "name": "Badges",
+  "version": "1.0.0",
+  "description": "Badges for what members have done. They come by themselves, or from a moderator.",
+  "api": 1,
+  "capabilities": ["pages", "database", "jobs", "notifications"],
+  "settings": [
+    { "key": "beside", "label": "How many badges to show beside the name on posts", "type": "number", "default": 3, "help": "0 shows them only on profiles." }
+  ],
+  "styles": ["badges.css"]
+}

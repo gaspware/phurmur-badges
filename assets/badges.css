@@ -1,0 +1,13 @@
+.badges-icon { display: inline-grid; place-items: center; flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: color-mix(in srgb, var(--c) 18%, var(--ph-panel)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 55%, var(--ph-panel)); color: color-mix(in srgb, var(--c) 70%, var(--ph-text)); font-size: .9rem; font-weight: 700; line-height: 1; }
+.badges-row { display: inline-flex; gap: .2rem; }
+.badges-row a { text-decoration: none; }
+.badges-pill { display: inline-flex; align-items: center; gap: .45rem; padding: .2rem .7rem .2rem .25rem; border: 1px solid var(--ph-line); border-radius: 2rem; color: inherit; text-decoration: none; }
+.badges-pill:hover { border-color: var(--ph-link); }
+.badges-list { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1rem; padding: 0; }
+.badges-list li { display: inline-flex; align-items: center; gap: .4rem; }
+.badges-list form { font-size: .88rem; }
+.badges-mine h2 { margin: 1.5rem 0 .6rem; }
+.list > li:has(> .badges-icon) { flex-wrap: nowrap; }
+.list > li:has(> .badges-icon) > .meta { white-space: nowrap; }
+.badges-mine select { width: auto; max-width: 100%; }
+.list .badges-icon { width: 2.4rem; height: 2.4rem; font-size: 1.2rem; }
